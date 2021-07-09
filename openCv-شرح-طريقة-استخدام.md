@@ -1,0 +1,2 @@
+### OpenCv سوف ادلك على المقاطع التي استخدمها لتشغيل مكتبه wiki في صفحه 
+## تم استخدام الطريقة التي في الفيديو [Face Detection in 2 Minutes using OpenCV and Python](https://www.youtube.com/watch?v=7IFhsbfby9s&t=70s)
